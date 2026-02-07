@@ -1,0 +1,11 @@
+{
+  "name": "release-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node tests/app.test.js",
+    "build": "echo 'Building project...' && mkdir -p dist && echo 'compiled' > dist/main.js"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
